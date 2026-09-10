@@ -1,0 +1,5 @@
+LightmappedGeneric
+{
+    "$basetexture" "nature/grass01"
+    "$bumpmap" "nature/grass01_norm"
+}

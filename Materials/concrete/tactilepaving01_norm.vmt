@@ -1,0 +1,5 @@
+LightmappedGeneric
+{
+    "$basetexture" "concrete/tactilepaving01"
+    "$bumpmap" "concrete/tactilepaving01_norm"
+}

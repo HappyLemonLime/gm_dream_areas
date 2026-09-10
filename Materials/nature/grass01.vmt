@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	$basetexture nature/grass01
+	$surfaceprop grass
+	$bumpmap nature/grass01_norm
+	$envmap env_cubemap
+	$envmaptint 0.01
+}

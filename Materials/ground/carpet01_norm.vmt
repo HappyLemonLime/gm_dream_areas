@@ -1,0 +1,5 @@
+LightmappedGeneric
+{
+    $basetexture ground/carpet01
+    $bumpmap ground/carpet01_norm
+}
