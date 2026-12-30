@@ -1,0 +1,3598 @@
+versioninfo
+{
+	"editorversion" "400"
+	"editorbuild" "8873"
+	"mapversion" "2"
+	"formatversion" "100"
+	"prefab" "0"
+	autosave
+	{
+		"originalname" "C:/Users/Lemon/Desktop/gm_dream_areas/Test Maps/gm_apartmenttest/instances/apt_bathtub.vmf"
+	}
+}
+visgroups
+{
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "0"
+	"nGridSpacing" "1"
+}
+palette_plus
+{
+	"color0" "255 255 255"
+	"color1" "255 255 255"
+	"color2" "255 255 255"
+	"color3" "255 255 255"
+	"color4" "255 255 255"
+	"color5" "255 255 255"
+	"color6" "255 255 255"
+	"color7" "255 255 255"
+	"color8" "255 255 255"
+	"color9" "255 255 255"
+	"color10" "255 255 255"
+	"color11" "255 255 255"
+	"color12" "255 255 255"
+	"color13" "255 255 255"
+	"color14" "255 255 255"
+	"color15" "255 255 255"
+}
+colorcorrection_plus
+{
+	"name0" ""
+	"weight0" "1"
+	"name1" ""
+	"weight1" "1"
+	"name2" ""
+	"weight2" "1"
+	"name3" ""
+	"weight3" "1"
+}
+light_plus
+{
+	"samples_sun" "6"
+	"samples_ambient" "40"
+	"samples_vis" "256"
+	"texlight" ""
+	"incremental_delay" "0"
+	"bake_dist" "1024"
+	"radius_scale" "1"
+	"brightness_scale" "1"
+	"ao_scale" "0"
+	"bounced" "1"
+	"incremental" "1"
+	"supersample" "0"
+	"bleed_hack" "1"
+	"soften_cosine" "0"
+	"debug" "0"
+	"cubemap" "1"
+}
+postprocess_plus
+{
+	"enable" "1"
+	"copied_from_controller" "1"
+	"bloom_scale" "1"
+	"bloom_exponent" "2.5"
+	"bloom_saturation" "1"
+	"auto_exposure_min" "0.5"
+	"auto_exposure_max" "2"
+	"tonemap_percent_target" "60"
+	"tonemap_percent_bright_pixels" "2"
+	"tonemap_min_avg_luminance" "3"
+	"tonemap_rate" "1"
+	"vignette_enable" "0"
+	"vignette_start" "1"
+	"vignette_end" "2"
+	"vignette_blur" "0"
+}
+bgimages_plus
+{
+}
+world
+{
+	"id" "1"
+	"mapversion" "2"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_day01_01"
+	solid
+	{
+		"id" "29"
+		side
+		{
+			"id" "320"
+			"plane" "(-17 48 -36) (-17 51 -36) (-19 53 -36)"
+			vertices_plus
+			{
+				"v" "-17 48 -36"
+				"v" "-17 51 -36"
+				"v" "-19 53 -36"
+				"v" "-25 53 -36"
+				"v" "-25 48 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.665] 0.15"
+			"vaxis" "[-0 1 0 61.3311] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "319"
+			"plane" "(-17 48 -34) (-25 48 -34) (-25 53 -34)"
+			vertices_plus
+			{
+				"v" "-17 48 -34"
+				"v" "-25 48 -34"
+				"v" "-25 53 -34"
+				"v" "-19 53 -34"
+				"v" "-17 51 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.665] 0.15"
+			"vaxis" "[0 -1 0 -503.997] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "318"
+			"plane" "(-19 53 -36) (-19 53 -34) (-25 53 -34)"
+			vertices_plus
+			{
+				"v" "-19 53 -36"
+				"v" "-19 53 -34"
+				"v" "-25 53 -34"
+				"v" "-25 53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 1 304] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "317"
+			"plane" "(-25 48 -36) (-25 48 -34) (-17 48 -34)"
+			vertices_plus
+			{
+				"v" "-25 48 -36"
+				"v" "-25 48 -34"
+				"v" "-17 48 -34"
+				"v" "-17 48 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 1 304] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "316"
+			"plane" "(-25 53 -36) (-25 53 -34) (-25 48 -34)"
+			vertices_plus
+			{
+				"v" "-25 53 -36"
+				"v" "-25 53 -34"
+				"v" "-25 48 -34"
+				"v" "-25 48 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0 -1 0 -320] 0.25"
+			"vaxis" "[0 0 1 304] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "315"
+			"plane" "(-17 48 -36) (-17 48 -34) (-17 51 -34)"
+			vertices_plus
+			{
+				"v" "-17 48 -36"
+				"v" "-17 48 -34"
+				"v" "-17 51 -34"
+				"v" "-17 51 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707107 -0.707106 178.62] 0.15"
+			"vaxis" "[0 -0.707107 -0.707107 -231.126] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "314"
+			"plane" "(-17 51 -36) (-17 51 -34) (-19 53 -34)"
+			vertices_plus
+			{
+				"v" "-17 51 -36"
+				"v" "-17 51 -34"
+				"v" "-19 53 -34"
+				"v" "-19 53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.403994 0.580338 -0.707103 168.736] 0.15"
+			"vaxis" "[0.403993 -0.580332 -0.70711 -221.247] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "3"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "5"
+		side
+		{
+			"id" "181"
+			"plane" "(28 -68 57) (28 -68 -56) (-28 -68 -56)"
+			vertices_plus
+			{
+				"v" "28 -68 57"
+				"v" "28 -68 -56"
+				"v" "-28 -68 -56"
+				"v" "-28 -68 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "180"
+			"plane" "(-28 -68 57) (-28 -68 -56) (-28 -65 -56)"
+			vertices_plus
+			{
+				"v" "-28 -68 57"
+				"v" "-28 -68 -56"
+				"v" "-28 -65 -56"
+				"v" "-28 -65 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "179"
+			"plane" "(28 -65 -56) (28 -68 -56) (28 -68 57)"
+			vertices_plus
+			{
+				"v" "28 -65 -56"
+				"v" "28 -68 -56"
+				"v" "28 -68 57"
+				"v" "28 -65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 -1 -80.0016] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "178"
+			"plane" "(28 -68 57) (-28 -68 57) (-28 -65 57)"
+			vertices_plus
+			{
+				"v" "28 -68 57"
+				"v" "-28 -68 57"
+				"v" "-28 -65 57"
+				"v" "28 -65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 378.667] 0.15"
+			"vaxis" "[0 -1 0 -306.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "177"
+			"plane" "(-28 -68 -56) (28 -68 -56) (28 -65 -56)"
+			vertices_plus
+			{
+				"v" "-28 -68 -56"
+				"v" "28 -68 -56"
+				"v" "28 -65 -56"
+				"v" "-28 -65 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[1 0 0 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "176"
+			"plane" "(-28 -65 57) (-28 -65 -56) (28 -65 -56)"
+			vertices_plus
+			{
+				"v" "-28 -65 57"
+				"v" "-28 -65 -56"
+				"v" "28 -65 -56"
+				"v" "28 -65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 378.667] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "4"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "6"
+		side
+		{
+			"id" "187"
+			"plane" "(-28 68 57) (-28 68 -56) (28 68 -56)"
+			vertices_plus
+			{
+				"v" "-28 68 57"
+				"v" "-28 68 -56"
+				"v" "28 68 -56"
+				"v" "28 68 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "186"
+			"plane" "(-28 65 -56) (-28 68 -56) (-28 68 57)"
+			vertices_plus
+			{
+				"v" "-28 65 -56"
+				"v" "-28 68 -56"
+				"v" "-28 68 57"
+				"v" "-28 65 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "185"
+			"plane" "(28 68 57) (28 68 -56) (28 65 -56)"
+			vertices_plus
+			{
+				"v" "28 68 57"
+				"v" "28 68 -56"
+				"v" "28 65 -56"
+				"v" "28 65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 -1 -80.0016] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "184"
+			"plane" "(-28 65 57) (-28 68 57) (28 68 57)"
+			vertices_plus
+			{
+				"v" "-28 65 57"
+				"v" "-28 68 57"
+				"v" "28 68 57"
+				"v" "28 65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -496.003] 0.15"
+			"vaxis" "[-0 1 0 205.331] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "183"
+			"plane" "(28 65 -56) (28 68 -56) (-28 68 -56)"
+			vertices_plus
+			{
+				"v" "28 65 -56"
+				"v" "28 68 -56"
+				"v" "-28 68 -56"
+				"v" "-28 65 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[1 0 0 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "182"
+			"plane" "(28 65 57) (28 65 -56) (-28 65 -56)"
+			vertices_plus
+			{
+				"v" "28 65 57"
+				"v" "28 65 -56"
+				"v" "-28 65 -56"
+				"v" "-28 65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -496.003] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "4"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "7"
+		side
+		{
+			"id" "193"
+			"plane" "(-28 -65 -56) (-28 65 -56) (-28 65 57)"
+			vertices_plus
+			{
+				"v" "-28 -65 -56"
+				"v" "-28 65 -56"
+				"v" "-28 65 57"
+				"v" "-28 -65 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "192"
+			"plane" "(-25 -65 57) (-28 -65 57) (-28 65 57)"
+			vertices_plus
+			{
+				"v" "-25 -65 57"
+				"v" "-28 -65 57"
+				"v" "-28 65 57"
+				"v" "-25 65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[1 0 0 178.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "191"
+			"plane" "(-28 65 -56) (-28 -65 -56) (-25 -65 -56)"
+			vertices_plus
+			{
+				"v" "-28 65 -56"
+				"v" "-28 -65 -56"
+				"v" "-25 -65 -56"
+				"v" "-25 65 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[1 0 0 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "190"
+			"plane" "(-25 -65 -56) (-28 -65 -56) (-28 -65 57)"
+			vertices_plus
+			{
+				"v" "-25 -65 -56"
+				"v" "-28 -65 -56"
+				"v" "-28 -65 57"
+				"v" "-25 -65 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "189"
+			"plane" "(-28 65 57) (-28 65 -56) (-25 65 -56)"
+			vertices_plus
+			{
+				"v" "-28 65 57"
+				"v" "-28 65 -56"
+				"v" "-25 65 -56"
+				"v" "-25 65 57"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "188"
+			"plane" "(-25 65 -56) (-25 -65 -56) (-25 -65 57)"
+			vertices_plus
+			{
+				"v" "-25 65 -56"
+				"v" "-25 -65 -56"
+				"v" "-25 -65 57"
+				"v" "-25 65 57"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 -1 -214.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "4"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "8"
+		side
+		{
+			"id" "199"
+			"plane" "(28 65 -56) (28 -65 -56) (28 -65 -34)"
+			vertices_plus
+			{
+				"v" "28 65 -56"
+				"v" "28 -65 -56"
+				"v" "28 -65 -34"
+				"v" "28 65 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 -1 -80.0016] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "198"
+			"plane" "(28 65 -34) (28 -65 -34) (25 -65 -34)"
+			vertices_plus
+			{
+				"v" "28 65 -34"
+				"v" "28 -65 -34"
+				"v" "25 -65 -34"
+				"v" "25 65 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[1 0 0 472] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "197"
+			"plane" "(25 -65 -56) (28 -65 -56) (28 65 -56)"
+			vertices_plus
+			{
+				"v" "25 -65 -56"
+				"v" "28 -65 -56"
+				"v" "28 65 -56"
+				"v" "25 65 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[1 0 0 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "196"
+			"plane" "(28 -65 -34) (28 -65 -56) (25 -65 -56)"
+			vertices_plus
+			{
+				"v" "28 -65 -34"
+				"v" "28 -65 -56"
+				"v" "25 -65 -56"
+				"v" "25 -65 -34"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "195"
+			"plane" "(25 65 -56) (28 65 -56) (28 65 -34)"
+			vertices_plus
+			{
+				"v" "25 65 -56"
+				"v" "28 65 -56"
+				"v" "28 65 -34"
+				"v" "25 65 -34"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "194"
+			"plane" "(25 -65 -56) (25 65 -56) (25 65 -34)"
+			vertices_plus
+			{
+				"v" "25 -65 -56"
+				"v" "25 65 -56"
+				"v" "25 65 -34"
+				"v" "25 -65 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "4"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "9"
+		side
+		{
+			"id" "205"
+			"plane" "(-28 -68 -58) (28 -68 -58) (28 68 -58)"
+			vertices_plus
+			{
+				"v" "-28 -68 -58"
+				"v" "28 -68 -58"
+				"v" "28 68 -58"
+				"v" "-28 68 -58"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[1 0 0 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "204"
+			"plane" "(28 -68 -56) (28 -68 -58) (-28 -68 -58)"
+			vertices_plus
+			{
+				"v" "28 -68 -56"
+				"v" "28 -68 -58"
+				"v" "-28 -68 -58"
+				"v" "-28 -68 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "203"
+			"plane" "(-28 68 -56) (-28 68 -58) (28 68 -58)"
+			vertices_plus
+			{
+				"v" "-28 68 -56"
+				"v" "-28 68 -58"
+				"v" "28 68 -58"
+				"v" "28 68 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "202"
+			"plane" "(-28 -68 -56) (-28 -68 -58) (-28 68 -58)"
+			vertices_plus
+			{
+				"v" "-28 -68 -56"
+				"v" "-28 -68 -58"
+				"v" "-28 68 -58"
+				"v" "-28 68 -56"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "201"
+			"plane" "(28 68 -56) (28 68 -58) (28 -68 -58)"
+			vertices_plus
+			{
+				"v" "28 68 -56"
+				"v" "28 68 -58"
+				"v" "28 -68 -58"
+				"v" "28 -68 -56"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 -1 -80.0016] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "200"
+			"plane" "(28 -68 -56) (-28 -68 -56) (-28 68 -56)"
+			vertices_plus
+			{
+				"v" "28 -68 -56"
+				"v" "-28 -68 -56"
+				"v" "-28 68 -56"
+				"v" "28 68 -56"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[1 0 0 325.333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "4"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "33"
+		side
+		{
+			"id" "350"
+			"plane" "(25.414 65 39.586) (26 65 41) (25.414 65 42.414)"
+			vertices_plus
+			{
+				"v" "25.414 65 39.586"
+				"v" "26 65 41"
+				"v" "25.414 65 42.414"
+				"v" "24 65 43"
+				"v" "22.586 65 42.414"
+				"v" "22 65 41"
+				"v" "22.586 65 39.586"
+				"v" "24 65 39"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -60] 0.25"
+			"vaxis" "[0 0 1 10] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "349"
+			"plane" "(24 64 39) (22.586 64 39.586) (22 64 41)"
+			vertices_plus
+			{
+				"v" "24 64 39"
+				"v" "22.586 64 39.586"
+				"v" "22 64 41"
+				"v" "22.586 64 42.414"
+				"v" "24 64 43"
+				"v" "25.414 64 42.414"
+				"v" "26 64 41"
+				"v" "25.414 64 39.586"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -91.408] 0.25"
+			"vaxis" "[0 0 1 5.85779] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "348"
+			"plane" "(24 65 39) (22.586 65 39.586) (22.586 64 39.586)"
+			vertices_plus
+			{
+				"v" "24 65 39"
+				"v" "22.586 65 39.586"
+				"v" "22.586 64 39.586"
+				"v" "24 64 39"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.85355 -0.382668 -0.353577 -93.5994] 0.25"
+			"vaxis" "[0.353536 0.923885 -0.146449 195.618] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "347"
+			"plane" "(22.586 65 39.586) (22 65 41) (22 64 41)"
+			vertices_plus
+			{
+				"v" "22.586 65 39.586"
+				"v" "22 65 41"
+				"v" "22 64 41"
+				"v" "22.586 64 39.586"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.353567 -0.382655 -0.85356 -225.263] 0.25"
+			"vaxis" "[0.146474 0.923891 -0.353511 247.111] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "346"
+			"plane" "(22 65 41) (22.586 65 42.414) (22.586 64 42.414)"
+			vertices_plus
+			{
+				"v" "22 65 41"
+				"v" "22.586 65 42.414"
+				"v" "22.586 64 42.414"
+				"v" "22 64 41"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.353581 -0.382641 -0.85356 -163.038] 0.25"
+			"vaxis" "[-0.146439 0.923897 -0.353511 16.8887] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "345"
+			"plane" "(22.586 65 42.414) (24 65 43) (24 64 43)"
+			vertices_plus
+			{
+				"v" "22.586 65 42.414"
+				"v" "24 65 43"
+				"v" "24 64 43"
+				"v" "22.586 64 42.414"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.853536 -0.382674 -0.353606 -202.685] 0.25"
+			"vaxis" "[-0.353571 0.923883 -0.14638 0.462402] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "344"
+			"plane" "(24 65 43) (25.414 65 42.414) (25.414 64 42.414)"
+			vertices_plus
+			{
+				"v" "24 65 43"
+				"v" "25.414 65 42.414"
+				"v" "25.414 64 42.414"
+				"v" "24 64 43"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.853536 -0.382706 0.353571 -68.3081] 0.25"
+			"vaxis" "[-0.353571 0.92387 0.146464 206.097] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "343"
+			"plane" "(25.414 65 42.414) (26 65 41) (26 64 41)"
+			vertices_plus
+			{
+				"v" "25.414 65 42.414"
+				"v" "26 65 41"
+				"v" "26 64 41"
+				"v" "25.414 64 42.414"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.353581 -0.38272 0.853526 -203.951] 0.25"
+			"vaxis" "[-0.146439 0.923864 0.353596 149.9] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "342"
+			"plane" "(26 65 41) (25.414 65 39.586) (25.414 64 39.586)"
+			vertices_plus
+			{
+				"v" "26 65 41"
+				"v" "25.414 65 39.586"
+				"v" "25.414 64 39.586"
+				"v" "26 64 41"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.353577 -0.382668 0.85355 -232.256] 0.25"
+			"vaxis" "[0.146449 0.923885 0.353536 138.187] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "341"
+			"plane" "(25.414 65 39.586) (24 65 39) (24 64 39)"
+			vertices_plus
+			{
+				"v" "25.414 65 39.586"
+				"v" "24 65 39"
+				"v" "24 64 39"
+				"v" "25.414 64 39.586"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.85355 -0.382668 0.353577 -203.915] 0.25"
+			"vaxis" "[0.353536 0.923885 0.14645 149.928] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 229 162"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "32"
+		side
+		{
+			"id" "340"
+			"plane" "(24.707 65 40.293) (25 65 41) (24.707 65 41.707)"
+			vertices_plus
+			{
+				"v" "24.707 65 40.293"
+				"v" "25 65 41"
+				"v" "24.707 65 41.707"
+				"v" "24 65 42"
+				"v" "23.293 65 41.707"
+				"v" "23 65 41"
+				"v" "23.293 65 40.293"
+				"v" "24 65 40"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -60] 0.25"
+			"vaxis" "[0 0 1 10] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "339"
+			"plane" "(24 -65 40) (23.293 -65 40.293) (23 -65 41)"
+			vertices_plus
+			{
+				"v" "24 -65 40"
+				"v" "23.293 -65 40.293"
+				"v" "23 -65 41"
+				"v" "23.293 -65 41.707"
+				"v" "24 -65 42"
+				"v" "24.707 -65 41.707"
+				"v" "25 -65 41"
+				"v" "24.707 -65 40.293"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -60] 0.25"
+			"vaxis" "[0 0 1 10] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "338"
+			"plane" "(24 65 40) (23.293 65 40.293) (23.293 -65 40.293)"
+			vertices_plus
+			{
+				"v" "24 65 40"
+				"v" "23.293 65 40.293"
+				"v" "23.293 -65 40.293"
+				"v" "24 -65 40"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[-0.923869 -0 0.382706 -502.909] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "337"
+			"plane" "(23.293 65 40.293) (23 65 41) (23 -65 41)"
+			vertices_plus
+			{
+				"v" "23.293 65 40.293"
+				"v" "23 65 41"
+				"v" "23 -65 41"
+				"v" "23.293 -65 40.293"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[-0.382706 -0 0.92387 383.449] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "336"
+			"plane" "(23 65 41) (23.293 65 41.707) (23.293 -65 41.707)"
+			vertices_plus
+			{
+				"v" "23 65 41"
+				"v" "23.293 65 41.707"
+				"v" "23.293 -65 41.707"
+				"v" "23 -65 41"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[0.382706 0 0.92387 313.032] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "335"
+			"plane" "(23.293 65 41.707) (24 65 42) (24 -65 42)"
+			vertices_plus
+			{
+				"v" "23.293 65 41.707"
+				"v" "24 65 42"
+				"v" "24 -65 42"
+				"v" "23.293 -65 41.707"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[0.92387 0 0.382706 352.892] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "334"
+			"plane" "(24 65 42) (24.707 65 41.707) (24.707 -65 41.707)"
+			vertices_plus
+			{
+				"v" "24 65 42"
+				"v" "24.707 65 41.707"
+				"v" "24.707 -65 41.707"
+				"v" "24 -65 42"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[0.92387 0 -0.382706 481.481] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "333"
+			"plane" "(24.707 65 41.707) (25 65 41) (25 -65 41)"
+			vertices_plus
+			{
+				"v" "24.707 65 41.707"
+				"v" "25 65 41"
+				"v" "25 -65 41"
+				"v" "24.707 -65 41.707"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[0.382707 0 -0.92387 -398.755] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "332"
+			"plane" "(25 65 41) (24.707 65 40.293) (24.707 -65 40.293)"
+			vertices_plus
+			{
+				"v" "25 65 41"
+				"v" "24.707 65 40.293"
+				"v" "24.707 -65 40.293"
+				"v" "25 -65 41"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[0 0 -1 -348] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "331"
+			"plane" "(24.707 65 40.293) (24 65 40) (24 -65 40)"
+			vertices_plus
+			{
+				"v" "24.707 65 40.293"
+				"v" "24 65 40"
+				"v" "24 -65 40"
+				"v" "24.707 -65 40.293"
+			}
+			"material" "METAL/METALWALL001A"
+			"uaxis" "[-0.92387 -0 -0.382706 -356.184] 0.25"
+			"vaxis" "[-0 1 0 252] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 187 100"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "31"
+		side
+		{
+			"id" "330"
+			"plane" "(25.414 -64 39.586) (26 -64 41) (25.414 -64 42.414)"
+			vertices_plus
+			{
+				"v" "25.414 -64 39.586"
+				"v" "26 -64 41"
+				"v" "25.414 -64 42.414"
+				"v" "24 -64 43"
+				"v" "22.586 -64 42.414"
+				"v" "22 -64 41"
+				"v" "22.586 -64 39.586"
+				"v" "24 -64 39"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[1 0 0 34.5549] 0.25"
+			"vaxis" "[0 0 -1 -13.489] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "329"
+			"plane" "(24 -65 39) (22.586 -65 39.586) (22 -65 41)"
+			vertices_plus
+			{
+				"v" "24 -65 39"
+				"v" "22.586 -65 39.586"
+				"v" "22 -65 41"
+				"v" "22.586 -65 42.414"
+				"v" "24 -65 43"
+				"v" "25.414 -65 42.414"
+				"v" "26 -65 41"
+				"v" "25.414 -65 39.586"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -60] 0.25"
+			"vaxis" "[0 0 1 10] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "328"
+			"plane" "(24 -64 39) (22.586 -64 39.586) (22.586 -65 39.586)"
+			vertices_plus
+			{
+				"v" "24 -64 39"
+				"v" "22.586 -64 39.586"
+				"v" "22.586 -65 39.586"
+				"v" "24 -65 39"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.35363 0.923842 0.146489 109.534] 0.25"
+			"vaxis" "[0.85351 0.382771 -0.35356 161.145] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "327"
+			"plane" "(22.586 -64 39.586) (22 -64 41) (22 -65 41)"
+			vertices_plus
+			{
+				"v" "22.586 -64 39.586"
+				"v" "22 -64 41"
+				"v" "22 -65 41"
+				"v" "22.586 -65 39.586"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.146464 0.923837 0.353655 58.0132] 0.25"
+			"vaxis" "[0.353571 0.382784 -0.8535 29.4757] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "326"
+			"plane" "(22 -64 41) (22.586 -64 42.414) (22.586 -65 42.414)"
+			vertices_plus
+			{
+				"v" "22 -64 41"
+				"v" "22.586 -64 42.414"
+				"v" "22.586 -65 42.414"
+				"v" "22 -65 41"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.146499 0.923832 0.353655 32.2344] 0.25"
+			"vaxis" "[-0.353556 0.382798 -0.8535 91.7078] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "325"
+			"plane" "(22.586 -64 42.414) (24 -64 43) (24 -65 43)"
+			vertices_plus
+			{
+				"v" "22.586 -64 42.414"
+				"v" "24 -64 43"
+				"v" "24 -65 43"
+				"v" "22.586 -65 42.414"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.353595 0.923845 0.146559 48.6611] 0.25"
+			"vaxis" "[-0.853525 0.382765 -0.353532 52.0433] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "324"
+			"plane" "(24 -64 43) (25.414 -64 42.414) (25.414 -65 42.414)"
+			vertices_plus
+			{
+				"v" "24 -64 43"
+				"v" "25.414 -64 42.414"
+				"v" "25.414 -65 42.414"
+				"v" "24 -65 43"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.353596 0.923859 -0.146474 99.0698] 0.25"
+			"vaxis" "[-0.853526 0.382733 0.353566 186.414] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "323"
+			"plane" "(25.414 -64 42.414) (26 -64 41) (26 -65 41)"
+			vertices_plus
+			{
+				"v" "25.414 -64 42.414"
+				"v" "26 -64 41"
+				"v" "26 -65 41"
+				"v" "25.414 -65 42.414"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.146499 0.923864 -0.353571 155.257] 0.25"
+			"vaxis" "[-0.353556 0.38272 0.853536 50.7646] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "322"
+			"plane" "(26 -64 41) (25.414 -64 39.586) (25.414 -65 39.586)"
+			vertices_plus
+			{
+				"v" "26 -64 41"
+				"v" "25.414 -64 39.586"
+				"v" "25.414 -65 39.586"
+				"v" "26 -65 41"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.146464 0.92387 -0.353571 185.727] 0.25"
+			"vaxis" "[0.353571 0.382706 0.853536 233.217] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "321"
+			"plane" "(25.414 -64 39.586) (24 -64 39) (24 -65 39)"
+			vertices_plus
+			{
+				"v" "25.414 -64 39.586"
+				"v" "24 -64 39"
+				"v" "24 -65 39"
+				"v" "25.414 -65 39.586"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.35363 0.923842 -0.146489 155.239] 0.25"
+			"vaxis" "[0.85351 0.382771 0.35356 50.8347] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 205 186"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "28"
+		side
+		{
+			"id" "313"
+			"plane" "(-13 -65 -36) (-13 -65 -34) (-13 -59 -34)"
+			vertices_plus
+			{
+				"v" "-13 -65 -36"
+				"v" "-13 -65 -34"
+				"v" "-13 -59 -34"
+				"v" "-13 -59 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707106 -0.707106 150.583] 0.15"
+			"vaxis" "[0 -0.707106 -0.707106 -204.471] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "312"
+			"plane" "(-13 -65 -34) (-25 -65 -34) (-25 -53 -34)"
+			vertices_plus
+			{
+				"v" "-13 -65 -34"
+				"v" "-25 -65 -34"
+				"v" "-25 -53 -34"
+				"v" "-19 -53 -34"
+				"v" "-13 -59 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[1 0 0 280] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "311"
+			"plane" "(-13 -65 -36) (-13 -59 -36) (-19 -53 -36)"
+			vertices_plus
+			{
+				"v" "-13 -65 -36"
+				"v" "-13 -59 -36"
+				"v" "-19 -53 -36"
+				"v" "-25 -53 -36"
+				"v" "-25 -65 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -20.1428] 0.15"
+			"vaxis" "[0 -1 0 -193.442] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "310"
+			"plane" "(-13 -65 -36) (-25 -65 -36) (-25 -65 -34)"
+			vertices_plus
+			{
+				"v" "-13 -65 -36"
+				"v" "-25 -65 -36"
+				"v" "-25 -65 -34"
+				"v" "-13 -65 -34"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "309"
+			"plane" "(-19 -53 -36) (-19 -53 -34) (-25 -53 -34)"
+			vertices_plus
+			{
+				"v" "-19 -53 -36"
+				"v" "-19 -53 -34"
+				"v" "-25 -53 -34"
+				"v" "-25 -53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.707107 -0 -0.707107 -138.465] 0.15"
+			"vaxis" "[0.707107 0 -0.707107 84.5749] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "308"
+			"plane" "(-25 -53 -36) (-25 -53 -34) (-25 -65 -34)"
+			vertices_plus
+			{
+				"v" "-25 -53 -36"
+				"v" "-25 -53 -34"
+				"v" "-25 -65 -34"
+				"v" "-25 -65 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 453.331] 0.15"
+			"vaxis" "[0 0 1 320] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "307"
+			"plane" "(-13 -59 -36) (-13 -59 -34) (-19 -53 -34)"
+			vertices_plus
+			{
+				"v" "-13 -59 -36"
+				"v" "-13 -59 -34"
+				"v" "-19 -53 -34"
+				"v" "-19 -53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.499998 0.500002 -0.707106 10.1255] 0.15"
+			"vaxis" "[0.499998 -0.500002 -0.707106 -64.0132] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 175 164"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "27"
+		side
+		{
+			"id" "306"
+			"plane" "(-25 48 -34) (-17 48 -34) (-17 -51.08 -34)"
+			vertices_plus
+			{
+				"v" "-25 48 -34"
+				"v" "-17 48 -34"
+				"v" "-17 -51.08 -34"
+				"v" "-19 -53 -34"
+				"v" "-25 -53 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.665] 0.15"
+			"vaxis" "[0 -1 0 -477.331] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "305"
+			"plane" "(-17 -51.08 -36) (-17 48 -36) (-25 48 -36)"
+			vertices_plus
+			{
+				"v" "-17 -51.08 -36"
+				"v" "-17 48 -36"
+				"v" "-25 48 -36"
+				"v" "-25 -53 -36"
+				"v" "-19 -53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 208] 0.25"
+			"vaxis" "[1 0 0 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "304"
+			"plane" "(-25 -53 -34) (-19 -53 -34) (-19 -53 -36)"
+			vertices_plus
+			{
+				"v" "-25 -53 -34"
+				"v" "-19 -53 -34"
+				"v" "-19 -53 -36"
+				"v" "-25 -53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -488] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "303"
+			"plane" "(-17 48 -34) (-25 48 -34) (-25 48 -36)"
+			vertices_plus
+			{
+				"v" "-17 48 -34"
+				"v" "-25 48 -34"
+				"v" "-25 48 -36"
+				"v" "-17 48 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -488] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "302"
+			"plane" "(-25 48 -34) (-25 -53 -34) (-25 -53 -36)"
+			vertices_plus
+			{
+				"v" "-25 48 -34"
+				"v" "-25 -53 -34"
+				"v" "-25 -53 -36"
+				"v" "-25 48 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 208] 0.25"
+			"vaxis" "[0 0 -1 -488] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "301"
+			"plane" "(-17 -51.08 -34) (-17 48 -34) (-17 48 -36)"
+			vertices_plus
+			{
+				"v" "-17 -51.08 -34"
+				"v" "-17 48 -34"
+				"v" "-17 48 -36"
+				"v" "-17 -51.08 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707107 -0.707107 158.73] 0.15"
+			"vaxis" "[0 -0.707107 -0.707107 -212.619] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "300"
+			"plane" "(-19 -53 -34) (-17 -51.08 -34) (-17 -51.08 -36)"
+			vertices_plus
+			{
+				"v" "-19 -53 -34"
+				"v" "-17 -51.08 -34"
+				"v" "-17 -51.08 -36"
+				"v" "-19 -53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.391793 0.588641 -0.707107 166.743] 0.15"
+			"vaxis" "[-0.391793 -0.588641 -0.707107 -220.632] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 225 130"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "26"
+		side
+		{
+			"id" "299"
+			"plane" "(-25 53 -36) (-25 53 -34) (-19 53 -34)"
+			vertices_plus
+			{
+				"v" "-25 53 -36"
+				"v" "-25 53 -34"
+				"v" "-19 53 -34"
+				"v" "-19 53 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.707106 0 -0.707106 474.023] 0.15"
+			"vaxis" "[-0.707106 -0 -0.707106 -15.9104] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "298"
+			"plane" "(-25 53 -34) (-25 65 -34) (-13 65 -34)"
+			vertices_plus
+			{
+				"v" "-25 53 -34"
+				"v" "-25 65 -34"
+				"v" "-13 65 -34"
+				"v" "-13 59 -34"
+				"v" "-19 53 -34"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 -1 0 -477.331] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "297"
+			"plane" "(-25 53 -36) (-19 53 -36) (-13 59 -36)"
+			vertices_plus
+			{
+				"v" "-25 53 -36"
+				"v" "-19 53 -36"
+				"v" "-13 59 -36"
+				"v" "-13 65 -36"
+				"v" "-25 65 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 225.188] 0.15"
+			"vaxis" "[-1 -0 0 -438.778] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "296"
+			"plane" "(-25 53 -36) (-25 65 -36) (-25 65 -34)"
+			vertices_plus
+			{
+				"v" "-25 53 -36"
+				"v" "-25 65 -36"
+				"v" "-25 65 -34"
+				"v" "-25 53 -34"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "295"
+			"plane" "(-13 59 -36) (-13 59 -34) (-13 65 -34)"
+			vertices_plus
+			{
+				"v" "-13 59 -36"
+				"v" "-13 59 -34"
+				"v" "-13 65 -34"
+				"v" "-13 65 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707107 -0.707107 184.974] 0.15"
+			"vaxis" "[0 -0.707107 -0.707107 -238.862] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "294"
+			"plane" "(-13 65 -36) (-13 65 -34) (-25 65 -34)"
+			vertices_plus
+			{
+				"v" "-13 65 -36"
+				"v" "-13 65 -34"
+				"v" "-25 65 -34"
+				"v" "-25 65 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 0 1 320] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "293"
+			"plane" "(-19 53 -36) (-19 53 -34) (-13 59 -34)"
+			vertices_plus
+			{
+				"v" "-19 53 -36"
+				"v" "-19 53 -34"
+				"v" "-13 59 -34"
+				"v" "-13 59 -36"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.500002 0.499998 -0.707106 255.458] 0.15"
+			"vaxis" "[-0.500002 -0.499998 -0.707106 -309.345] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 203 112"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "25"
+		side
+		{
+			"id" "292"
+			"plane" "(-25 53 -16) (-25 53 -14) (-19 53 -14)"
+			vertices_plus
+			{
+				"v" "-25 53 -16"
+				"v" "-25 53 -14"
+				"v" "-19 53 -14"
+				"v" "-19 53 -16"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.707106 0 -0.707106 56.3047] 0.15"
+			"vaxis" "[-0.707106 -0 -0.707106 -433.629] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "291"
+			"plane" "(-25 53 -14) (-25 65 -14) (-13 65 -14)"
+			vertices_plus
+			{
+				"v" "-25 53 -14"
+				"v" "-25 65 -14"
+				"v" "-13 65 -14"
+				"v" "-13 59 -14"
+				"v" "-19 53 -14"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 -1 0 -477.331] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "290"
+			"plane" "(-25 53 -16) (-19 53 -16) (-13 59 -16)"
+			vertices_plus
+			{
+				"v" "-25 53 -16"
+				"v" "-19 53 -16"
+				"v" "-13 59 -16"
+				"v" "-13 65 -16"
+				"v" "-25 65 -16"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 225.188] 0.15"
+			"vaxis" "[-1 -0 0 -438.778] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "289"
+			"plane" "(-25 53 -16) (-25 65 -16) (-25 65 -14)"
+			vertices_plus
+			{
+				"v" "-25 53 -16"
+				"v" "-25 65 -16"
+				"v" "-25 65 -14"
+				"v" "-25 53 -14"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -8] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "288"
+			"plane" "(-13 59 -16) (-13 59 -14) (-13 65 -14)"
+			vertices_plus
+			{
+				"v" "-13 59 -16"
+				"v" "-13 59 -14"
+				"v" "-13 65 -14"
+				"v" "-13 65 -16"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707107 -0.707107 279.255] 0.15"
+			"vaxis" "[0 -0.707107 -0.707107 -144.581] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "287"
+			"plane" "(-13 65 -16) (-13 65 -14) (-25 65 -14)"
+			vertices_plus
+			{
+				"v" "-13 65 -16"
+				"v" "-13 65 -14"
+				"v" "-25 65 -14"
+				"v" "-25 65 -16"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 0 1 186.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "286"
+			"plane" "(-19 53 -16) (-19 53 -14) (-13 59 -14)"
+			vertices_plus
+			{
+				"v" "-19 53 -16"
+				"v" "-19 53 -14"
+				"v" "-13 59 -14"
+				"v" "-13 59 -16"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.500002 0.499998 -0.707106 349.738] 0.15"
+			"vaxis" "[-0.500002 -0.499998 -0.707106 -215.064] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 113 150"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "24"
+		side
+		{
+			"id" "285"
+			"plane" "(-25 53 -4) (-25 53 -2) (-19 53 -2)"
+			vertices_plus
+			{
+				"v" "-25 53 -4"
+				"v" "-25 53 -2"
+				"v" "-19 53 -2"
+				"v" "-19 53 -4"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.707106 0 -0.707106 112.873] 0.15"
+			"vaxis" "[-0.707106 -0 -0.707106 -377.06] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "284"
+			"plane" "(-25 53 -2) (-25 65 -2) (-13 65 -2)"
+			vertices_plus
+			{
+				"v" "-25 53 -2"
+				"v" "-25 65 -2"
+				"v" "-13 65 -2"
+				"v" "-13 59 -2"
+				"v" "-19 53 -2"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 -1 0 -477.331] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "283"
+			"plane" "(-25 53 -4) (-19 53 -4) (-13 59 -4)"
+			vertices_plus
+			{
+				"v" "-25 53 -4"
+				"v" "-19 53 -4"
+				"v" "-13 59 -4"
+				"v" "-13 65 -4"
+				"v" "-25 65 -4"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 225.188] 0.15"
+			"vaxis" "[-1 -0 0 -438.778] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "282"
+			"plane" "(-25 53 -4) (-25 65 -4) (-25 65 -2)"
+			vertices_plus
+			{
+				"v" "-25 53 -4"
+				"v" "-25 65 -4"
+				"v" "-25 65 -2"
+				"v" "-25 53 -2"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -24] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "281"
+			"plane" "(-13 59 -4) (-13 59 -2) (-13 65 -2)"
+			vertices_plus
+			{
+				"v" "-13 59 -4"
+				"v" "-13 59 -2"
+				"v" "-13 65 -2"
+				"v" "-13 65 -4"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707107 -0.707107 335.823] 0.15"
+			"vaxis" "[0 -0.707107 -0.707107 -88.0127] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "280"
+			"plane" "(-13 65 -4) (-13 65 -2) (-25 65 -2)"
+			vertices_plus
+			{
+				"v" "-13 65 -4"
+				"v" "-13 65 -2"
+				"v" "-25 65 -2"
+				"v" "-25 65 -4"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 0 1 106.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "279"
+			"plane" "(-19 53 -4) (-19 53 -2) (-13 59 -2)"
+			vertices_plus
+			{
+				"v" "-19 53 -4"
+				"v" "-19 53 -2"
+				"v" "-13 59 -2"
+				"v" "-13 59 -4"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.500002 0.499998 -0.707106 406.309] 0.15"
+			"vaxis" "[-0.500002 -0.499998 -0.707106 -158.496] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 251 124"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "23"
+		side
+		{
+			"id" "278"
+			"plane" "(-25 53 8) (-25 53 10) (-19 53 10)"
+			vertices_plus
+			{
+				"v" "-25 53 8"
+				"v" "-25 53 10"
+				"v" "-19 53 10"
+				"v" "-19 53 8"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.707106 0 -0.707106 169.441] 0.15"
+			"vaxis" "[-0.707106 -0 -0.707106 -320.492] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "277"
+			"plane" "(-25 53 10) (-25 65 10) (-13 65 10)"
+			vertices_plus
+			{
+				"v" "-25 53 10"
+				"v" "-25 65 10"
+				"v" "-13 65 10"
+				"v" "-13 59 10"
+				"v" "-19 53 10"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 -1 0 -477.331] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "276"
+			"plane" "(-25 53 8) (-19 53 8) (-13 59 8)"
+			vertices_plus
+			{
+				"v" "-25 53 8"
+				"v" "-19 53 8"
+				"v" "-13 59 8"
+				"v" "-13 65 8"
+				"v" "-25 65 8"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 225.188] 0.15"
+			"vaxis" "[-1 -0 0 -438.778] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "275"
+			"plane" "(-25 53 8) (-25 65 8) (-25 65 10)"
+			vertices_plus
+			{
+				"v" "-25 53 8"
+				"v" "-25 65 8"
+				"v" "-25 65 10"
+				"v" "-25 53 10"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-0 1 0 16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "274"
+			"plane" "(-13 59 8) (-13 59 10) (-13 65 10)"
+			vertices_plus
+			{
+				"v" "-13 59 8"
+				"v" "-13 59 10"
+				"v" "-13 65 10"
+				"v" "-13 65 8"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 0.707107 -0.707107 392.392] 0.15"
+			"vaxis" "[0 -0.707107 -0.707107 -31.4443] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "273"
+			"plane" "(-13 65 8) (-13 65 10) (-25 65 10)"
+			vertices_plus
+			{
+				"v" "-13 65 8"
+				"v" "-13 65 10"
+				"v" "-25 65 10"
+				"v" "-25 65 8"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 186.667] 0.15"
+			"vaxis" "[0 0 1 26.6666] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "272"
+			"plane" "(-19 53 8) (-19 53 10) (-13 59 10)"
+			vertices_plus
+			{
+				"v" "-19 53 8"
+				"v" "-19 53 10"
+				"v" "-13 59 10"
+				"v" "-13 59 8"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.500002 0.499998 -0.707106 462.876] 0.15"
+			"vaxis" "[-0.500002 -0.499998 -0.707106 -101.927] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 145 226"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "21"
+		side
+		{
+			"id" "271"
+			"plane" "(3 -65 34) (3 -65 26) (-5 -65 26)"
+			vertices_plus
+			{
+				"v" "3 -65 34"
+				"v" "3 -65 26"
+				"v" "-5 -65 26"
+				"v" "-5 -65 34"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "270"
+			"plane" "(-5 -65 34) (-5 -65 26) (-5 -64 26)"
+			vertices_plus
+			{
+				"v" "-5 -65 34"
+				"v" "-5 -65 26"
+				"v" "-5 -64 26"
+				"v" "-5 -64 34"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0 -1 0 -248] 0.25"
+			"vaxis" "[0 0 -1 -100.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "269"
+			"plane" "(3 -64 26) (3 -65 26) (3 -65 34)"
+			vertices_plus
+			{
+				"v" "3 -64 26"
+				"v" "3 -65 26"
+				"v" "3 -65 34"
+				"v" "3 -64 34"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0 1 0 232] 0.25"
+			"vaxis" "[0 0 -1 -100.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "268"
+			"plane" "(3 -65 34) (-5 -65 34) (-5 -64 34)"
+			vertices_plus
+			{
+				"v" "3 -65 34"
+				"v" "-5 -65 34"
+				"v" "-5 -64 34"
+				"v" "3 -64 34"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[-0 1 0 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "267"
+			"plane" "(-5 -65 26) (3 -65 26) (3 -64 26)"
+			vertices_plus
+			{
+				"v" "-5 -65 26"
+				"v" "3 -65 26"
+				"v" "3 -64 26"
+				"v" "-5 -64 26"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 -1 0 -212] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "266"
+			"plane" "(-5 -64 34) (-5 -64 26) (3 -64 26)"
+			vertices_plus
+			{
+				"v" "-5 -64 34"
+				"v" "-5 -64 26"
+				"v" "3 -64 26"
+				"v" "3 -64 34"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 -100.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 239 116"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "20"
+		side
+		{
+			"id" "265"
+			"plane" "(2 -56.4301 33) (2 -59.4301 27.527) (-4 -59.4301 27.526)"
+			vertices_plus
+			{
+				"v" "2 -56.4301 33"
+				"v" "2 -59.4301 27.527"
+				"v" "-4 -59.4301 27.526"
+				"v" "-4 -56.4301 33"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[1 -0.0106613 -0.0195667 254.128] 0.25"
+			"vaxis" "[-0.0222826 -0.48046 -0.876733 -228.538] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "264"
+			"plane" "(-4 -56.4301 33) (-4 -59.4301 27.527) (-4 -58.89 27.197)"
+			vertices_plus
+			{
+				"v" "-4 -56.4301 33"
+				"v" "-4 -59.4301 27.527"
+				"v" "-4 -58.89 27.197"
+				"v" "-4 -55.86 32.651"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0 -0.866025 0.5 -27.1831] 0.25"
+			"vaxis" "[0 -0.5 -0.866025 -234.542] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "263"
+			"plane" "(2 -58.89 27.198) (2 -59.4301 27.526) (2 -56.4301 33)"
+			vertices_plus
+			{
+				"v" "2 -58.89 27.198"
+				"v" "2 -59.4301 27.526"
+				"v" "2 -56.4301 33"
+				"v" "2 -55.86 32.651"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0 0.866025 -0.5 11.1831] 0.25"
+			"vaxis" "[0 -0.5 -0.866025 -234.542] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "262"
+			"plane" "(2 -55.86 32.653) (2 -56.4301 33) (-4 -56.4301 33)"
+			vertices_plus
+			{
+				"v" "2 -55.86 32.653"
+				"v" "2 -56.4301 33"
+				"v" "-4 -56.4301 33"
+				"v" "-4 -55.86 32.652"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[-0 0.854406 -0.519605 15.5049] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "261"
+			"plane" "(-4 -58.89 27.197) (-4 -59.4301 27.526) (2 -59.4301 27.526)"
+			vertices_plus
+			{
+				"v" "-4 -58.89 27.197"
+				"v" "-4 -59.4301 27.526"
+				"v" "2 -59.4301 27.526"
+				"v" "2 -58.89 27.197"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 -0.854406 0.519605 -199.508] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "260"
+			"plane" "(-4 -55.86 32.651) (-4 -58.89 27.197) (2 -58.89 27.197)"
+			vertices_plus
+			{
+				"v" "-4 -55.86 32.651"
+				"v" "-4 -58.89 27.197"
+				"v" "2 -58.89 27.197"
+				"v" "2 -55.86 32.652"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0.00787556 -0.0144896 -239.634] 0.25"
+			"vaxis" "[0.0164907 -0.485587 -0.874033 -230.409] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 205 178"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "19"
+		side
+		{
+			"id" "259"
+			"plane" "(0 -64 31) (0 -64 29) (-2 -64 29)"
+			vertices_plus
+			{
+				"v" "0 -64 31"
+				"v" "0 -64 29"
+				"v" "-2 -64 29"
+				"v" "-2 -64 31"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "258"
+			"plane" "(-2 -64 31) (-2 -64 29) (-2 -58 29)"
+			vertices_plus
+			{
+				"v" "-2 -64 31"
+				"v" "-2 -64 29"
+				"v" "-2 -58 29"
+				"v" "-2 -57 31"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0 -1 0 -4] 0.25"
+			"vaxis" "[0 0 -1 -100.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "257"
+			"plane" "(0 -58 29) (0 -64 29) (0 -64 31)"
+			vertices_plus
+			{
+				"v" "0 -58 29"
+				"v" "0 -64 29"
+				"v" "0 -64 31"
+				"v" "0 -57 31"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0 1 0 244] 0.25"
+			"vaxis" "[0 0 -1 -100.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "256"
+			"plane" "(0 -57 31) (0 -64 31) (-2 -64 31)"
+			vertices_plus
+			{
+				"v" "0 -57 31"
+				"v" "0 -64 31"
+				"v" "-2 -64 31"
+				"v" "-2 -57 31"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[-0 1 0 40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "255"
+			"plane" "(-2 -58 29) (-2 -64 29) (0 -64 29)"
+			vertices_plus
+			{
+				"v" "-2 -58 29"
+				"v" "-2 -64 29"
+				"v" "0 -64 29"
+				"v" "0 -58 29"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 -1 0 -224] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "254"
+			"plane" "(-2 -57 31) (-2 -58 29) (0 -58 29)"
+			vertices_plus
+			{
+				"v" "-2 -57 31"
+				"v" "-2 -58 29"
+				"v" "0 -58 29"
+				"v" "0 -57 31"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 131 160"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "18"
+		side
+		{
+			"id" "253"
+			"plane" "(-4 -58.89 27.197) (-4 -58.5699 27) (-4 -55.5699 32.468)"
+			vertices_plus
+			{
+				"v" "-4 -58.89 27.197"
+				"v" "-4 -58.5699 27"
+				"v" "-4 -55.5699 32.468"
+				"v" "-4 -55.86 32.648"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0 -0.866025 0.5 -27.1831] 0.25"
+			"vaxis" "[0 -0.5 -0.866025 -234.542] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "252"
+			"plane" "(2 -58.5699 27) (2 -58.89 27.196) (2 -55.86 32.65)"
+			vertices_plus
+			{
+				"v" "2 -58.5699 27"
+				"v" "2 -58.89 27.196"
+				"v" "2 -55.86 32.65"
+				"v" "2 -55.5699 32.472"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0 0.866025 -0.5 11.1831] 0.25"
+			"vaxis" "[0 -0.5 -0.866025 -234.542] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "251"
+			"plane" "(2 -55.5601 32.474) (2 -55.86 32.652) (-4 -55.86 32.651)"
+			vertices_plus
+			{
+				"v" "2 -55.5601 32.474"
+				"v" "2 -55.86 32.652"
+				"v" "-4 -55.86 32.651"
+				"v" "-4 -55.5699 32.473"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[-0 0.854406 -0.519605 15.5049] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "250"
+			"plane" "(-4 -58.5601 27) (-4 -58.89 27.198) (2 -58.89 27.197)"
+			vertices_plus
+			{
+				"v" "-4 -58.5601 27"
+				"v" "-4 -58.89 27.198"
+				"v" "2 -58.89 27.197"
+				"v" "2 -58.5699 27"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 -0.854406 0.519605 -199.508] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "249"
+			"plane" "(-4 -55.5699 32.47) (-4 -58.5699 27) (2 -58.5601 27)"
+			vertices_plus
+			{
+				"v" "-4 -55.5699 32.47"
+				"v" "-4 -58.5699 27"
+				"v" "2 -58.5601 27"
+				"v" "2 -55.5699 32.47"
+			}
+			"material" "METAL/METALGRATE002A"
+			"uaxis" "[-1 -0 0 -76] 0.05"
+			"vaxis" "[0 -0.4806 -0.8769 -1.39648] 0.05"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "248"
+			"plane" "(2 -55.86 32.651) (2 -58.89 27.198) (-4 -58.89 27.197)"
+			vertices_plus
+			{
+				"v" "2 -55.86 32.651"
+				"v" "2 -58.89 27.198"
+				"v" "-4 -58.89 27.197"
+				"v" "-4 -55.86 32.652"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 153 194"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "16"
+		side
+		{
+			"id" "247"
+			"plane" "(-2 -64 -3) (-3 -64 -2) (-2 -64 -1)"
+			vertices_plus
+			{
+				"v" "-2 -64 -3"
+				"v" "-3 -64 -2"
+				"v" "-2 -64 -1"
+				"v" "-1 -64 -2"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -16] 0.25"
+			"vaxis" "[0 0 -1 -140] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "246"
+			"plane" "(-2 -62 -1) (-3 -62 -2) (-2 -62 -3)"
+			vertices_plus
+			{
+				"v" "-2 -62 -1"
+				"v" "-3 -62 -2"
+				"v" "-2 -62 -3"
+				"v" "-1 -62 -2"
+			}
+			"material" "CABLE/BLUE"
+			"uaxis" "[0 0 -1 -0] 0.25"
+			"vaxis" "[1 0 0 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "245"
+			"plane" "(-2 -64 -1) (-3 -64 -2) (-3 -62 -2)"
+			vertices_plus
+			{
+				"v" "-2 -64 -1"
+				"v" "-3 -64 -2"
+				"v" "-3 -62 -2"
+				"v" "-2 -62 -1"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.5 0.707107 0.5 169.747] 0.15"
+			"vaxis" "[0.5 -0.707107 0.5 -109.744] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "244"
+			"plane" "(-2 -62 -1) (-1 -62 -2) (-1 -64 -2)"
+			vertices_plus
+			{
+				"v" "-2 -62 -1"
+				"v" "-1 -62 -2"
+				"v" "-1 -64 -2"
+				"v" "-2 -64 -1"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.5 0.707106 -0.5 136.408] 0.15"
+			"vaxis" "[0.5 -0.707106 -0.5 -143.078] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "243"
+			"plane" "(-1 -62 -2) (-2 -62 -3) (-2 -64 -3)"
+			vertices_plus
+			{
+				"v" "-1 -62 -2"
+				"v" "-2 -62 -3"
+				"v" "-2 -64 -3"
+				"v" "-1 -64 -2"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.5 0.707107 -0.5 129.742] 0.15"
+			"vaxis" "[-0.5 -0.707107 -0.5 -149.747] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "242"
+			"plane" "(-3 -64 -2) (-2 -64 -3) (-2 -62 -3)"
+			vertices_plus
+			{
+				"v" "-3 -64 -2"
+				"v" "-2 -64 -3"
+				"v" "-2 -62 -3"
+				"v" "-3 -62 -2"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.5 0.707107 0.5 149.743] 0.15"
+			"vaxis" "[-0.5 -0.707107 0.5 -129.747] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 255 104"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "15"
+		side
+		{
+			"id" "241"
+			"plane" "(1 -64 -3) (0 -64 -2) (1 -64 -1)"
+			vertices_plus
+			{
+				"v" "1 -64 -3"
+				"v" "0 -64 -2"
+				"v" "1 -64 -1"
+				"v" "2 -64 -2"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -4] 0.25"
+			"vaxis" "[0 0 -1 -140] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "240"
+			"plane" "(1 -62 -1) (0 -62 -2) (1 -62 -3)"
+			vertices_plus
+			{
+				"v" "1 -62 -1"
+				"v" "0 -62 -2"
+				"v" "1 -62 -3"
+				"v" "2 -62 -2"
+			}
+			"material" "CABLE/RED"
+			"uaxis" "[0 0 -1 -0] 0.25"
+			"vaxis" "[1 0 0 4] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "239"
+			"plane" "(1 -64 -1) (0 -64 -2) (0 -62 -2)"
+			vertices_plus
+			{
+				"v" "1 -64 -1"
+				"v" "0 -64 -2"
+				"v" "0 -62 -2"
+				"v" "1 -62 -1"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.5 -0.707106 0.5 -392.266] 0.15"
+			"vaxis" "[-0.5 -0.707106 -0.5 -132.268] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "238"
+			"plane" "(1 -62 -1) (2 -62 -2) (2 -64 -2)"
+			vertices_plus
+			{
+				"v" "1 -62 -1"
+				"v" "2 -62 -2"
+				"v" "2 -64 -2"
+				"v" "1 -64 -1"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.5 -0.707107 -0.5 -425.602] 0.15"
+			"vaxis" "[-0.5 -0.707107 0.5 -98.9385] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "237"
+			"plane" "(2 -62 -2) (1 -62 -3) (1 -64 -3)"
+			vertices_plus
+			{
+				"v" "2 -62 -2"
+				"v" "1 -62 -3"
+				"v" "1 -64 -3"
+				"v" "2 -64 -2"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.5 -0.707107 -0.5 -412.272] 0.15"
+			"vaxis" "[0.5 -0.707107 0.5 -112.27] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "236"
+			"plane" "(0 -64 -2) (1 -64 -3) (1 -62 -3)"
+			vertices_plus
+			{
+				"v" "0 -64 -2"
+				"v" "1 -64 -3"
+				"v" "1 -62 -3"
+				"v" "0 -62 -2"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0.5 -0.707107 0.5 -392.272] 0.15"
+			"vaxis" "[0.5 -0.707107 -0.5 -132.27] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 209 226"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "14"
+		side
+		{
+			"id" "235"
+			"plane" "(-3.68201 -64 -5.68201) (-0.5 -64 -7) (2.68201 -64 -5.68201)"
+			vertices_plus
+			{
+				"v" "-3.68201 -64 -5.68201"
+				"v" "-0.5 -64 -7"
+				"v" "2.68201 -64 -5.68201"
+				"v" "4 -64 -2.5"
+				"v" "2.68201 -64 0.682007"
+				"v" "-0.5 -64 2"
+				"v" "-3.68201 -64 0.682007"
+				"v" "-5 -64 -2.5"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 -92.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "234"
+			"plane" "(-5 -65 -2.5) (-3.68201 -65 0.682007) (-0.5 -65 2)"
+			vertices_plus
+			{
+				"v" "-5 -65 -2.5"
+				"v" "-3.68201 -65 0.682007"
+				"v" "-0.5 -65 2"
+				"v" "2.68201 -65 0.682007"
+				"v" "4 -65 -2.5"
+				"v" "2.68201 -65 -5.68201"
+				"v" "-0.5 -65 -7"
+				"v" "-3.68201 -65 -5.68201"
+			}
+			"material" "DECALS/DECALMETALGRATE017A"
+			"uaxis" "[0 0 1 36] 0.25"
+			"vaxis" "[1 0 0 16] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "233"
+			"plane" "(-5 -64 -2.5) (-3.68201 -64 0.682007) (-3.68201 -65 0.682007)"
+			vertices_plus
+			{
+				"v" "-5 -64 -2.5"
+				"v" "-3.68201 -64 0.682007"
+				"v" "-3.68201 -65 0.682007"
+				"v" "-5 -65 -2.5"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.146446 0.923879 -0.353553 223.034] 0.25"
+			"vaxis" "[0.353553 0.382683 0.853554 246.56] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "232"
+			"plane" "(-3.68201 -64 0.682007) (-0.5 -64 2) (-0.5 -65 2)"
+			vertices_plus
+			{
+				"v" "-3.68201 -64 0.682007"
+				"v" "-0.5 -64 2"
+				"v" "-0.5 -65 2"
+				"v" "-3.68201 -65 0.682007"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.353552 0.923879 -0.146448 220.59] 0.25"
+			"vaxis" "[0.853551 0.382683 0.353558 252.458] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "231"
+			"plane" "(-0.5 -64 2) (2.68201 -64 0.682007) (2.68201 -65 0.682007)"
+			vertices_plus
+			{
+				"v" "-0.5 -64 2"
+				"v" "2.68201 -64 0.682007"
+				"v" "2.68201 -65 0.682007"
+				"v" "-0.5 -65 2"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.353552 0.92388 0.146448 219.42] 0.25"
+			"vaxis" "[0.853552 0.382683 -0.353558 255.288] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "230"
+			"plane" "(2.68201 -64 0.682007) (4 -64 -2.5) (4 -65 -2.5)"
+			vertices_plus
+			{
+				"v" "2.68201 -64 0.682007"
+				"v" "4 -64 -2.5"
+				"v" "4 -65 -2.5"
+				"v" "2.68201 -65 0.682007"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.146446 0.92388 0.353553 217.808] 0.25"
+			"vaxis" "[0.353553 0.382683 -0.853554 3.18738] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "229"
+			"plane" "(4 -64 -2.5) (2.68201 -64 -5.68201) (2.68201 -65 -5.68201)"
+			vertices_plus
+			{
+				"v" "4 -64 -2.5"
+				"v" "2.68201 -64 -5.68201"
+				"v" "2.68201 -65 -5.68201"
+				"v" "4 -65 -2.5"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.146446 0.92388 0.353553 214.29] 0.25"
+			"vaxis" "[-0.353553 0.382683 -0.853554 11.672] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "228"
+			"plane" "(2.68201 -64 -5.68201) (-0.5 -64 -7) (-0.5 -65 -7)"
+			vertices_plus
+			{
+				"v" "2.68201 -64 -5.68201"
+				"v" "-0.5 -64 -7"
+				"v" "-0.5 -65 -7"
+				"v" "2.68201 -65 -5.68201"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0.853549 0.382688 -0.353557 77.7747] 0.25"
+			"vaxis" "[-0.353557 -0.923877 -0.14645 -52.7339] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "227"
+			"plane" "(-0.5 -64 -7) (-3.68201 -64 -5.68201) (-3.68201 -65 -5.68201)"
+			vertices_plus
+			{
+				"v" "-0.5 -64 -7"
+				"v" "-3.68201 -64 -5.68201"
+				"v" "-3.68201 -65 -5.68201"
+				"v" "-0.5 -65 -7"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.353552 0.923879 -0.146448 236.006] 0.25"
+			"vaxis" "[-0.853551 0.382683 0.353558 215.247] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "226"
+			"plane" "(-3.68201 -64 -5.68201) (-5 -64 -2.5) (-5 -65 -2.5)"
+			vertices_plus
+			{
+				"v" "-3.68201 -64 -5.68201"
+				"v" "-5 -64 -2.5"
+				"v" "-5 -65 -2.5"
+				"v" "-3.68201 -65 -5.68201"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0.146446 0.923879 -0.353553 227.72] 0.25"
+			"vaxis" "[-0.353553 0.382683 0.853553 235.246] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 139 208"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "13"
+		side
+		{
+			"id" "225"
+			"plane" "(1 -64 -31) (1 -64 -33) (-3 -64 -33)"
+			vertices_plus
+			{
+				"v" "1 -64 -31"
+				"v" "1 -64 -33"
+				"v" "-3 -64 -33"
+				"v" "-3 -64 -31"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "224"
+			"plane" "(-3 -64 -31) (-3 -64 -33) (-3 -61 -33)"
+			vertices_plus
+			{
+				"v" "-3 -64 -31"
+				"v" "-3 -64 -33"
+				"v" "-3 -61 -33"
+				"v" "-3 -61 -31"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 286.663] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "223"
+			"plane" "(1 -61 -33) (1 -64 -33) (1 -64 -31)"
+			vertices_plus
+			{
+				"v" "1 -61 -33"
+				"v" "1 -64 -33"
+				"v" "1 -64 -31"
+				"v" "1 -61 -31"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0 -1 0 -483.517] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "222"
+			"plane" "(1 -61 -31) (1 -64 -31) (-3 -64 -31)"
+			vertices_plus
+			{
+				"v" "1 -61 -31"
+				"v" "1 -64 -31"
+				"v" "-3 -64 -31"
+				"v" "-3 -61 -31"
+				"v" "-2 -59 -31"
+				"v" "0 -59 -31"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 378.667] 0.15"
+			"vaxis" "[0 -1 0 -280] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "221"
+			"plane" "(-3 -61 -33) (-3 -64 -33) (1 -64 -33)"
+			vertices_plus
+			{
+				"v" "-3 -61 -33"
+				"v" "-3 -64 -33"
+				"v" "1 -64 -33"
+				"v" "1 -61 -33"
+				"v" "0 -59 -33"
+				"v" "-2 -59 -33"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 426.663] 0.15"
+			"vaxis" "[-1 -0 0 -365.333] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "220"
+			"plane" "(-2 -59 -33) (0 -59 -33) (0 -59 -31)"
+			vertices_plus
+			{
+				"v" "-2 -59 -33"
+				"v" "0 -59 -33"
+				"v" "0 -59 -31"
+				"v" "-2 -59 -31"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 420.241] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "219"
+			"plane" "(0 -59 -33) (1 -61 -33) (1 -61 -31)"
+			vertices_plus
+			{
+				"v" "0 -59 -33"
+				"v" "1 -61 -33"
+				"v" "1 -61 -31"
+				"v" "0 -59 -31"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.447214 -0.894427 0 -443.565] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "218"
+			"plane" "(-3 -61 -31) (-3 -61 -33) (-2 -59 -33)"
+			vertices_plus
+			{
+				"v" "-3 -61 -31"
+				"v" "-3 -61 -33"
+				"v" "-2 -59 -33"
+				"v" "-2 -59 -31"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[0.447214 0.894427 0 252.674] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 249 246"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "12"
+		side
+		{
+			"id" "217"
+			"plane" "(0 -61 -33) (0 -61 -34) (-2 -61 -34)"
+			vertices_plus
+			{
+				"v" "0 -61 -33"
+				"v" "0 -61 -34"
+				"v" "-2 -61 -34"
+				"v" "-2 -61 -33"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -44] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "216"
+			"plane" "(-2 -61 -33) (-2 -61 -34) (-2 -59 -34)"
+			vertices_plus
+			{
+				"v" "-2 -61 -33"
+				"v" "-2 -61 -34"
+				"v" "-2 -59 -34"
+				"v" "-2 -59 -33"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 293.331] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "215"
+			"plane" "(0 -59 -34) (0 -61 -34) (0 -61 -33)"
+			vertices_plus
+			{
+				"v" "0 -59 -34"
+				"v" "0 -61 -34"
+				"v" "0 -61 -33"
+				"v" "0 -59 -33"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[-0 1 0 433.331] 0.15"
+			"vaxis" "[0 0 -1 -80.0016] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "214"
+			"plane" "(0 -61 -33) (-2 -61 -33) (-2 -59 -33)"
+			vertices_plus
+			{
+				"v" "0 -61 -33"
+				"v" "-2 -61 -33"
+				"v" "-2 -59 -33"
+				"v" "0 -59 -33"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 378.667] 0.15"
+			"vaxis" "[0 -1 0 -286.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "213"
+			"plane" "(-2 -61 -34) (0 -61 -34) (0 -59 -34)"
+			vertices_plus
+			{
+				"v" "-2 -61 -34"
+				"v" "0 -61 -34"
+				"v" "0 -59 -34"
+				"v" "-2 -59 -34"
+			}
+			"material" "DECALS/DECALMETALGRATE017A"
+			"uaxis" "[-0 1 0 31.9922] 0.03125"
+			"vaxis" "[-1 -0 0 -63.998] 0.03125"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "212"
+			"plane" "(-2 -59 -33) (-2 -59 -34) (0 -59 -34)"
+			vertices_plus
+			{
+				"v" "-2 -59 -33"
+				"v" "-2 -59 -34"
+				"v" "0 -59 -34"
+				"v" "0 -59 -33"
+			}
+			"material" "METAL/METALWALL_SILO01A"
+			"uaxis" "[1 0 0 378.667] 0.15"
+			"vaxis" "[0 0 1 346.667] 0.15"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 127 244"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	solid
+	{
+		"id" "11"
+		side
+		{
+			"id" "211"
+			"plane" "(3 -65 -30) (3 -65 -34) (-5 -65 -34)"
+			vertices_plus
+			{
+				"v" "3 -65 -30"
+				"v" "3 -65 -34"
+				"v" "-5 -65 -34"
+				"v" "-5 -65 -30"
+			}
+			"material" "TOOLS/TOOLSNODRAW"
+			"uaxis" "[-1 -0 0 -48] 0.25"
+			"vaxis" "[0 0 -1 -40] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "210"
+			"plane" "(-5 -65 -30) (-5 -65 -34) (-5 -64 -34)"
+			vertices_plus
+			{
+				"v" "-5 -65 -30"
+				"v" "-5 -65 -34"
+				"v" "-5 -64 -34"
+				"v" "-5 -64 -30"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[0 -1 0 -248] 0.25"
+			"vaxis" "[0 0 -1 -92.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "209"
+			"plane" "(3 -64 -34) (3 -65 -34) (3 -65 -30)"
+			vertices_plus
+			{
+				"v" "3 -64 -34"
+				"v" "3 -65 -34"
+				"v" "3 -65 -30"
+				"v" "3 -64 -30"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-0 1 0 232] 0.25"
+			"vaxis" "[0 0 -1 -92.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "208"
+			"plane" "(3 -65 -30) (-5 -65 -30) (-5 -64 -30)"
+			vertices_plus
+			{
+				"v" "3 -65 -30"
+				"v" "-5 -65 -30"
+				"v" "-5 -64 -30"
+				"v" "3 -64 -30"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[-0 1 0 28] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "207"
+			"plane" "(-5 -65 -34) (3 -65 -34) (3 -64 -34)"
+			vertices_plus
+			{
+				"v" "-5 -65 -34"
+				"v" "3 -65 -34"
+				"v" "3 -64 -34"
+				"v" "-5 -64 -34"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 -1 0 -212] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "206"
+			"plane" "(-5 -64 -30) (-5 -64 -34) (3 -64 -34)"
+			vertices_plus
+			{
+				"v" "-5 -64 -30"
+				"v" "-5 -64 -34"
+				"v" "3 -64 -34"
+				"v" "3 -64 -30"
+			}
+			"material" "MECHANICS/METAL2"
+			"uaxis" "[-1 -0 0 -12] 0.25"
+			"vaxis" "[0 0 -1 -92.002] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "0 189 186"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "2"
+		editor
+		{
+			"color" "224 161 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "3"
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "2"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "4"
+		editor
+		{
+			"color" "224 161 0"
+			"groupid" "3"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+}
+cameras
+{
+	"activecamera" "-1"
+}
+cordons
+{
+	"active" "0"
+}

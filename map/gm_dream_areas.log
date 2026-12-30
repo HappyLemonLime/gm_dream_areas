@@ -245865,3 +245865,1158 @@ Total triangle count: 13273
 Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
 31 seconds elapsed
 
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (1)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (4)
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (2) (498290 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 3974 texinfos to 1788
+Reduced 312 texdatas to 242 (14426 bytes to 11468)
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+26 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2087 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (1)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (20)
+Optimized: 680 visible clusters (0.53%)
+Total clusters visible: 128022
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 396
+visdatasize:111673  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+24 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (199)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (25)
+transfers 4823510, max 748
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+Build Patch/Sample Hash Table(s).....Done<0.0722 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7.
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (501604 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4010 texinfos to 1823
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+5 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 897 portalclusters
+2139 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (7)
+Optimized: 700 visible clusters (0.53%)
+Total clusters visible: 131759
+Average clusters visible: 146
+Building PAS...
+Average clusters audible: 402
+visdatasize:113679  compressed from 215280
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+7 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (24)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (15)
+transfers 4833524, max 749
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0375 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (6)
+FinalLightFace Done
+Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (11)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  90/4096         4320/196608   ( 2.2%) 
+brushes               1387/65535       16644/786420   ( 2.1%) 
+brushsides            9518/655350      76144/5242800  ( 1.5%) 
+planes                4916/65536       98320/1310720  ( 7.5%) 
+vertexes              9587/65536      115044/786432   (14.6%) 
+nodes                 2787/65536       89184/2097152  ( 4.3%) 
+texinfos              1823/32768      131256/2359296  ( 5.6%) 
+texdata                242/8192         7744/262144   ( 3.0%) 
+dispinfos              113/0           19888/0        ( 0.0%) 
+disp_verts            9153/0          183060/0        ( 0.0%) 
+disp_tris            14464/0           28928/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples      143100/0          143100/0        ( 0.0%) 
+faces                 4948/65536      277088/3670016  ( 7.6%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces             3292/65536      184352/3670016  ( 5.0%) 
+leaves                2878/65536       92096/2097152  ( 4.4%) 
+leaffaces             5498/65536       10996/131072   ( 8.4%) 
+leafbrushes           3140/65536        6280/131072   ( 4.8%) 
+areas                   20/1024          160/8192     ( 2.0%) 
+surfedges            36528/512000     146112/2048000  ( 7.1%) 
+edges                22667/256000      90668/1024000  ( 8.9%) 
+LDR worldlights        344/8192        30272/720896   ( 4.2%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips            481/32768        4810/327680   ( 1.5%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          7656/65536       15312/131072   (11.7%) 
+cubemapsamples          71/1024         1136/16384    ( 6.9%) 
+overlays                23/8192         8096/2883584  ( 0.3%) 
+LDR lightdata         [variable]     3636284/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      113679/16777216 ( 0.7%) 
+entdata               [variable]      453338/4194304  (10.8%) 
+LDR ambient table     2878/65536       11512/262144   ( 4.4%) 
+HDR ambient table     2878/65536       11512/262144   ( 4.4%) 
+LDR leaf ambient      9883/65536      276724/1835008  (15.1%) 
+HDR leaf ambient      2878/65536       80584/1835008  ( 4.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]       76756/0        ( 0.0%) 
+dtl prp lght          [variable]           4/0        ( 0.0%) 
+HDR dtl prp lght      [variable]           4/0        ( 0.0%) 
+static props          [variable]       20980/0        ( 0.0%) 
+static prop count      200/16384           0/0        ( 1.2%) 
+pakfile               [variable]     6600761/0        ( 0.0%) 
+physics               [variable]      501604/4194304  (12.0%) 
+physics terrain       [variable]       30589/1048576  ( 2.9%) 
+
+Level flags = 0
+
+Total triangle count: 13413
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+1 minute, 2 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Water found with no water_lod_control entity, creating a default one.
+1 second elapsed
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (1)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (1)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+9 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2094 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (8)
+Optimized: 681 visible clusters (0.53%)
+Total clusters visible: 128697
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 395
+visdatasize:111648  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+8 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (13)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (8)
+transfers 4826933, max 749
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0347 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (4)
+FinalLightFace Done
+Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (8)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  90/4096         4320/196608   ( 2.2%) 
+brushes               1386/65535       16632/786420   ( 2.1%) 
+brushsides            9505/655350      76040/5242800  ( 1.5%) 
+planes                4916/65536       98320/1310720  ( 7.5%) 
+vertexes              9569/65536      114828/786432   (14.6%) 
+nodes                 2776/65536       88832/2097152  ( 4.2%) 
+texinfos              1815/32768      130680/2359296  ( 5.5%) 
+texdata                242/8192         7744/262144   ( 3.0%) 
+dispinfos              113/0           19888/0        ( 0.0%) 
+disp_verts            9153/0          183060/0        ( 0.0%) 
+disp_tris            14464/0           28928/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples      143100/0          143100/0        ( 0.0%) 
+faces                 4938/65536      276528/3670016  ( 7.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces             3283/65536      183848/3670016  ( 5.0%) 
+leaves                2867/65536       91744/2097152  ( 4.4%) 
+leaffaces             5473/65536       10946/131072   ( 8.4%) 
+leafbrushes           3141/65536        6282/131072   ( 4.8%) 
+areas                   20/1024          160/8192     ( 2.0%) 
+surfedges            36409/512000     145636/2048000  ( 7.1%) 
+edges                22600/256000      90400/1024000  ( 8.8%) 
+LDR worldlights        344/8192        30272/720896   ( 4.2%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips            465/32768        4650/327680   ( 1.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          7464/65536       14928/131072   (11.4%) 
+cubemapsamples          71/1024         1136/16384    ( 6.9%) 
+overlays                23/8192         8096/2883584  ( 0.3%) 
+LDR lightdata         [variable]     3635496/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      111648/16777216 ( 0.7%) 
+entdata               [variable]      453333/4194304  (10.8%) 
+LDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+HDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+LDR leaf ambient      9787/65536      274036/1835008  (14.9%) 
+HDR leaf ambient      2867/65536       80276/1835008  ( 4.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]       76756/0        ( 0.0%) 
+dtl prp lght          [variable]           4/0        ( 0.0%) 
+HDR dtl prp lght      [variable]           4/0        ( 0.0%) 
+static props          [variable]       20976/0        ( 0.0%) 
+static prop count      200/16384           0/0        ( 1.2%) 
+pakfile               [variable]     6600761/0        ( 0.0%) 
+physics               [variable]      500828/4194304  (11.9%) 
+physics terrain       [variable]       30589/1048576  ( 2.9%) 
+
+Level flags = 0
+
+Total triangle count: 13354
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+36 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (0) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+5 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2094 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (6)
+Optimized: 681 visible clusters (0.53%)
+Total clusters visible: 128697
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 395
+visdatasize:111648  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+6 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (11)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (8)
+transfers 4828300, max 749
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0341 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (4)
+FinalLightFace Done
+Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (6)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  90/4096         4320/196608   ( 2.2%) 
+brushes               1386/65535       16632/786420   ( 2.1%) 
+brushsides            9501/655350      76008/5242800  ( 1.4%) 
+planes                4910/65536       98200/1310720  ( 7.5%) 
+vertexes              9569/65536      114828/786432   (14.6%) 
+nodes                 2776/65536       88832/2097152  ( 4.2%) 
+texinfos              1815/32768      130680/2359296  ( 5.5%) 
+texdata                242/8192         7744/262144   ( 3.0%) 
+dispinfos              113/0           19888/0        ( 0.0%) 
+disp_verts            9153/0          183060/0        ( 0.0%) 
+disp_tris            14464/0           28928/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples      143100/0          143100/0        ( 0.0%) 
+faces                 4938/65536      276528/3670016  ( 7.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces             3283/65536      183848/3670016  ( 5.0%) 
+leaves                2867/65536       91744/2097152  ( 4.4%) 
+leaffaces             5473/65536       10946/131072   ( 8.4%) 
+leafbrushes           3141/65536        6282/131072   ( 4.8%) 
+areas                   20/1024          160/8192     ( 2.0%) 
+surfedges            36409/512000     145636/2048000  ( 7.1%) 
+edges                22600/256000      90400/1024000  ( 8.8%) 
+LDR worldlights        344/8192        30272/720896   ( 4.2%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips            465/32768        4650/327680   ( 1.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          7464/65536       14928/131072   (11.4%) 
+cubemapsamples          71/1024         1136/16384    ( 6.9%) 
+overlays                23/8192         8096/2883584  ( 0.3%) 
+LDR lightdata         [variable]     3635496/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      111648/16777216 ( 0.7%) 
+entdata               [variable]      453333/4194304  (10.8%) 
+LDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+HDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+LDR leaf ambient      9783/65536      273924/1835008  (14.9%) 
+HDR leaf ambient      2867/65536       80276/1835008  ( 4.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]       76756/0        ( 0.0%) 
+dtl prp lght          [variable]           4/0        ( 0.0%) 
+HDR dtl prp lght      [variable]           4/0        ( 0.0%) 
+static props          [variable]       20976/0        ( 0.0%) 
+static prop count      200/16384           0/0        ( 1.2%) 
+pakfile               [variable]     6600761/0        ( 0.0%) 
+physics               [variable]      500828/4194304  (11.9%) 
+physics terrain       [variable]       30589/1048576  ( 2.9%) 
+
+Level flags = 0
+
+Total triangle count: 13354
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+33 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+4 seconds elapsed
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+4 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2094 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (9)
+Optimized: 681 visible clusters (0.53%)
+Total clusters visible: 128697
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 395
+visdatasize:111648  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+9 seconds elapsed
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (1)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+6 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2094 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (6)
+Optimized: 681 visible clusters (0.53%)
+Total clusters visible: 128697
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 395
+visdatasize:111648  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+6 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (12)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (8)
+transfers 4829041, max 749
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0346 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (4)
+FinalLightFace Done
+Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (7)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  90/4096         4320/196608   ( 2.2%) 
+brushes               1386/65535       16632/786420   ( 2.1%) 
+brushsides            9504/655350      76032/5242800  ( 1.5%) 
+planes                4914/65536       98280/1310720  ( 7.5%) 
+vertexes              9569/65536      114828/786432   (14.6%) 
+nodes                 2776/65536       88832/2097152  ( 4.2%) 
+texinfos              1815/32768      130680/2359296  ( 5.5%) 
+texdata                242/8192         7744/262144   ( 3.0%) 
+dispinfos              113/0           19888/0        ( 0.0%) 
+disp_verts            9153/0          183060/0        ( 0.0%) 
+disp_tris            14464/0           28928/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples      143100/0          143100/0        ( 0.0%) 
+faces                 4938/65536      276528/3670016  ( 7.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces             3283/65536      183848/3670016  ( 5.0%) 
+leaves                2867/65536       91744/2097152  ( 4.4%) 
+leaffaces             5473/65536       10946/131072   ( 8.4%) 
+leafbrushes           3141/65536        6282/131072   ( 4.8%) 
+areas                   20/1024          160/8192     ( 2.0%) 
+surfedges            36409/512000     145636/2048000  ( 7.1%) 
+edges                22600/256000      90400/1024000  ( 8.8%) 
+LDR worldlights        344/8192        30272/720896   ( 4.2%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips            465/32768        4650/327680   ( 1.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          7464/65536       14928/131072   (11.4%) 
+cubemapsamples          71/1024         1136/16384    ( 6.9%) 
+overlays                23/8192         8096/2883584  ( 0.3%) 
+LDR lightdata         [variable]     3635496/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      111648/16777216 ( 0.7%) 
+entdata               [variable]      453333/4194304  (10.8%) 
+LDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+HDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+LDR leaf ambient      9786/65536      274008/1835008  (14.9%) 
+HDR leaf ambient      2867/65536       80276/1835008  ( 4.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]       76756/0        ( 0.0%) 
+dtl prp lght          [variable]           4/0        ( 0.0%) 
+HDR dtl prp lght      [variable]           4/0        ( 0.0%) 
+static props          [variable]       20976/0        ( 0.0%) 
+static prop count      200/16384           0/0        ( 1.2%) 
+pakfile               [variable]     6600761/0        ( 0.0%) 
+physics               [variable]      500828/4194304  (11.9%) 
+physics terrain       [variable]       30589/1048576  ( 2.9%) 
+
+Level flags = 0
+
+Total triangle count: 13354
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+35 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (1)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+7 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2094 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (35)
+Optimized: 681 visible clusters (0.53%)
+Total clusters visible: 128697
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 395
+visdatasize:111648  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+35 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (10)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (5)
+transfers 4828291, max 749
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0321 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (2)
+FinalLightFace Done
+Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (5)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  90/4096         4320/196608   ( 2.2%) 
+brushes               1386/65535       16632/786420   ( 2.1%) 
+brushsides            9504/655350      76032/5242800  ( 1.5%) 
+planes                4944/65536       98880/1310720  ( 7.5%) 
+vertexes              9569/65536      114828/786432   (14.6%) 
+nodes                 2776/65536       88832/2097152  ( 4.2%) 
+texinfos              1815/32768      130680/2359296  ( 5.5%) 
+texdata                242/8192         7744/262144   ( 3.0%) 
+dispinfos              113/0           19888/0        ( 0.0%) 
+disp_verts            9153/0          183060/0        ( 0.0%) 
+disp_tris            14464/0           28928/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples      143100/0          143100/0        ( 0.0%) 
+faces                 4938/65536      276528/3670016  ( 7.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces             3283/65536      183848/3670016  ( 5.0%) 
+leaves                2867/65536       91744/2097152  ( 4.4%) 
+leaffaces             5473/65536       10946/131072   ( 8.4%) 
+leafbrushes           3141/65536        6282/131072   ( 4.8%) 
+areas                   20/1024          160/8192     ( 2.0%) 
+surfedges            36413/512000     145652/2048000  ( 7.1%) 
+edges                22602/256000      90408/1024000  ( 8.8%) 
+LDR worldlights        346/8192        30448/720896   ( 4.2%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips            465/32768        4650/327680   ( 1.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          7464/65536       14928/131072   (11.4%) 
+cubemapsamples          71/1024         1136/16384    ( 6.9%) 
+overlays                23/8192         8096/2883584  ( 0.3%) 
+LDR lightdata         [variable]     3635496/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      111648/16777216 ( 0.7%) 
+entdata               [variable]      454452/4194304  (10.8%) 
+LDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+HDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+LDR leaf ambient      9744/65536      272832/1835008  (14.9%) 
+HDR leaf ambient      2867/65536       80276/1835008  ( 4.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]       76756/0        ( 0.0%) 
+dtl prp lght          [variable]           4/0        ( 0.0%) 
+HDR dtl prp lght      [variable]           4/0        ( 0.0%) 
+static props          [variable]       21050/0        ( 0.0%) 
+static prop count      201/16384           0/0        ( 1.2%) 
+pakfile               [variable]     6600761/0        ( 0.0%) 
+physics               [variable]      500828/4194304  (11.9%) 
+physics terrain       [variable]       30589/1048576  ( 2.9%) 
+
+Level flags = 0
+
+Total triangle count: 13358
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+26 seconds elapsed
+
+
+
+
+materialPath: C:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod\materials
+Loading C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.vmf
+Can't find surfaceprop DefaultSilent for material ENVMAPS/SKY_NIGHTSTARSCLEAR, using default
+Patching WVT material: maps/gm_dream_areas/nature/blendgrassgravel01_wvt_patch
+Patching WVT material: maps/gm_dream_areas/concrete/blendconcretegravel001a_wvt_patch
+fixing up env_cubemap materials on brush sides...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+Material glass/glasswindowbreak070b is depending on itself through materialvar $crackmaterial! Ignoring...
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (1)
+ProcessBlock_Thread: 0...1...2...3...4...5...6...7...8...9...10 (0)
+Processing areas...done (0)
+Building Faces...done (0)
+Chop Details...done (0)
+Find Visible Detail Sides...
+Merged 146 detail faces...done (0)
+Merging details...done (0)
+FixTjuncs...
+PruneNodes...
+WriteBSP...
+done (0)
+writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.prt...
+Building visibility clusters...
+done (0)
+Creating default LDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Creating default HDR cubemaps for env_cubemap using skybox materials:
+   skybox/sky_day01_09*.vmt
+ ! Run buildcubemaps in the engine to get the correct cube maps.
+Finding displacement neighbors...
+Found a displacement edge abutting multiple other edges.
+Finding lightmap sample positions...
+Displacement Alpha : 0...1...2...3...4...5...6...7...8...9...10
+Building Physics collision data...
+done (1) (500828 bytes)
+Placing detail props : 0...1...2...3...4...5...6...7...8...9...10
+Water found with no water_lod_control entity, creating a default one.
+Compacting texture/material tables...
+Reduced 4002 texinfos to 1815
+Reduced 312 texdatas to 242 (14407 bytes to 11439)
+Writing C:\Users\Lemon\Desktop\gm_dream_areas\map\gm_dream_areas.bsp
+7 seconds elapsed
+
+
+
+4 threads
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+reading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.prt
+ 888 portalclusters
+2094 numportals
+BasePortalVis:       0...1...2...3...4...5...6...7...8...9...10 (0)
+PortalFlow:          0...1...2...3...4...5...6...7...8...9...10 (9)
+Optimized: 680 visible clusters (0.53%)
+Total clusters visible: 128696
+Average clusters visible: 144
+Building PAS...
+Average clusters audible: 395
+visdatasize:111648  compressed from 198912
+writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+10 seconds elapsed
+
+
+
+[Reading texlights from 'lights.rad']
+[51 texlights parsed from 'lights.rad']
+Loading c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+BuildFacelights:     0...1...2...3...4...5...6...7...8...9...10 (14)
+BuildVisLeafs:       0...1...2...3...4...5...6...7...8...9...10 (12)
+transfers 4828289, max 749
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (1)
+GatherLight:         0...1...2...3...4...5...6...7...8...9...10 (0)
+Build Patch/Sample Hash Table(s).....Done<0.0639 sec>
+FinalLightFace:      0...1...2...3...4...5...6...7...8...9...10 (7)
+FinalLightFace Done
+Computing detail prop lighting : 0...1...2...3...4...5...6...7...8...9...10
+0 of 0 (0% of) surface lights went in leaf ambient cubes.
+ThreadComputeLeafAmbient: 0...1...2...3...4...5...6...7...8...9...10 (8)
+Writing leaf ambient...done
+Ready to Finish
+
+Object names       Objects/Maxobjs  Memory / Maxmem  Fullness 
+------------       ---------------  ---------------  -------- 
+models                  90/4096         4320/196608   ( 2.2%) 
+brushes               1386/65535       16632/786420   ( 2.1%) 
+brushsides            9504/655350      76032/5242800  ( 1.5%) 
+planes                4944/65536       98880/1310720  ( 7.5%) 
+vertexes              9569/65536      114828/786432   (14.6%) 
+nodes                 2776/65536       88832/2097152  ( 4.2%) 
+texinfos              1815/32768      130680/2359296  ( 5.5%) 
+texdata                242/8192         7744/262144   ( 3.0%) 
+dispinfos              113/0           19888/0        ( 0.0%) 
+disp_verts            9153/0          183060/0        ( 0.0%) 
+disp_tris            14464/0           28928/0        ( 0.0%) 
+disp_multiblend          0/0               0/0        ( 0.0%) 
+disp_lmsamples      143100/0          143100/0        ( 0.0%) 
+faces                 4938/65536      276528/3670016  ( 7.5%) 
+hdr faces                0/65536           0/3670016  ( 0.0%) 
+origfaces             3283/65536      183848/3670016  ( 5.0%) 
+leaves                2867/65536       91744/2097152  ( 4.4%) 
+leaffaces             5473/65536       10946/131072   ( 8.4%) 
+leafbrushes           3141/65536        6282/131072   ( 4.8%) 
+areas                   20/1024          160/8192     ( 2.0%) 
+surfedges            36413/512000     145652/2048000  ( 7.1%) 
+edges                22602/256000      90408/1024000  ( 8.8%) 
+LDR worldlights        346/8192        30448/720896   ( 4.2%) 
+HDR worldlights          0/8192            0/720896   ( 0.0%) 
+leafwaterdata            3/32768          36/393216   ( 0.0%) 
+waterstrips            465/32768        4650/327680   ( 1.4%) 
+waterverts               0/65536           0/786432   ( 0.0%) 
+waterindices          7464/65536       14928/131072   (11.4%) 
+cubemapsamples          71/1024         1136/16384    ( 6.9%) 
+overlays                23/8192         8096/2883584  ( 0.3%) 
+LDR lightdata         [variable]     5032040/0        ( 0.0%) 
+HDR lightdata         [variable]           0/0        ( 0.0%) 
+visdata               [variable]      111648/16777216 ( 0.7%) 
+entdata               [variable]      454673/4194304  (10.8%) 
+LDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+HDR ambient table     2867/65536       11468/262144   ( 4.4%) 
+LDR leaf ambient      5821/65536      162988/1835008  ( 8.9%) 
+HDR leaf ambient      2867/65536       80276/1835008  ( 4.4%) 
+occluders                0/0               0/0        ( 0.0%) 
+occluder polygons        0/0               0/0        ( 0.0%) 
+occluder vert ind        0/0               0/0        ( 0.0%) 
+detail props          [variable]       76756/0        ( 0.0%) 
+dtl prp lght          [variable]        7334/0        ( 0.0%) 
+HDR dtl prp lght      [variable]           4/0        ( 0.0%) 
+static props          [variable]       21050/0        ( 0.0%) 
+static prop count      201/16384           0/0        ( 1.2%) 
+pakfile               [variable]     6600761/0        ( 0.0%) 
+physics               [variable]      500828/4194304  (11.9%) 
+physics terrain       [variable]       30589/1048576  ( 2.9%) 
+
+Level flags = 0
+
+Total triangle count: 13358
+Writing c:\users\lemon\desktop\gm_dream_areas\map\gm_dream_areas.bsp
+52 seconds elapsed
+
